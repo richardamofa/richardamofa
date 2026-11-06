@@ -1,18 +1,28 @@
-<h1 align="center"> Richard Osei Amofa </h1>
+
+<h1 align="center">richard osei amofa</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=0A66C2&size=24&center=true&vCenter=true&width=600&lines=Software+Engineer;Full-Stack+Developer;Building+Scalable+Software+Applications;Open+to+Opportunities+and+Collaborations" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=500&size=22&pause=1200&color=888888&center=true&vCenter=true&width=600&lines=software+engineer;full-stack+developer;building+useful+digital+products" alt="Typing SVG" />
 </p>
 
-
-<p align="center">Based in Ghana  </p>
- 
 <p align="center">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/TypeScript-3787BA?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
+  accra, ghana
 </p>
 
-<p align="center"> https://richardamofa.vercel.app/ </p>
+<p align="center">
+  <a href="https://richardamofa-seven.vercel.app/" target="_blank">
+    <strong>portfolio</strong>
+  </a>
+  &nbsp; · &nbsp;
+  <a href="https://linkedin.com/in/richardoseiamofa" target="_blank">
+    <strong>linkedIn</strong>
+  </a>
+</p>
+
+---
+
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,typescript,javascript,nextjs,tailwind,php,python,cpp,mysql,git&perline=5" />
+</p>
+
